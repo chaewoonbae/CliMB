@@ -1,0 +1,26 @@
+name: climb
+channels:
+  - pytorch
+  - nvidia
+  - pyg
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.4.0
+  - torchvision=0.19.0
+  - torchaudio=2.4.0
+  - pytorch-cuda=12.1
+  - pyg
+  - pytorch-scatter
+  - pytorch-sparse
+  - pytorch-cluster
+  - pytorch-spline-conv
+  - numpy
+  - pandas
+  - scikit-learn
+  - networkx
+  - matplotlib
+  - tqdm
+  - seaborn
+  - ogb
