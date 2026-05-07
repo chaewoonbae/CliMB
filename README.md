@@ -1,6 +1,6 @@
 # Official code implementation of CliMB
 
-This repository is the official implementation of Generalized and Expressive Message Passing via Clique Hierarchy.
+This repository is the official implementation of CliMB: Clique-Contextualized Message Blocks for Message Passing Neural Networks.
 
 ## Requirements
 
